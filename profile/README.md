@@ -12,6 +12,10 @@
 ![Research](https://img.shields.io/badge/Research-%26%20Development-7c3aed?style=for-the-badge)
 ![Software](https://img.shields.io/badge/Software-Security-059669?style=for-the-badge)
 
+<br>
+
+<img src="../images/RhinoGuard-banner-J01.jpg" alt="RhinoGuard Banner" width="50%">
+
 </div>
 
 ---
